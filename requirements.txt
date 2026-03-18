@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+torch
+sentencepiece
+safetensors
+numpy
+huggingface-hub
+tokenizers

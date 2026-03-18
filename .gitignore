@@ -3,6 +3,8 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+app/models/sentiment_indobert/model.safetensors
+
 # C extensions
 *.so
 
